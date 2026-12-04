@@ -24,7 +24,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project ZIP
-        run: unzip -q Knowledgess-revisado.zip -d extracted
+        run: unzip -q 'Knowledgess-revisado(2).zip' -d extracted
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
